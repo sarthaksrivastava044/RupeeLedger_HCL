@@ -1,0 +1,5 @@
+month,raw_rows,raw_gross,raw_refunds,raw_net,duplicates_removed,dup_net,cleaned_rows,gross_spend_inr,refunds_inr,refund_count,net_spend_inr,uncategorised_count,uncategorised_net_inr,month_end_count,boundary_ts_count,expected_clean_net,variance_inr,monthly_budget_inr,budget_variance_inr,utilization_pct,budget_status
+2026-01,20,98715.0,2920.0,95795.0,0,0.0,20,98715.0,2920.0,2,95795.0,2,4400.0,2,2,95795.0,0.0,88000.0,7795.0,108.9,BREACHED
+2026-02,20,71374.0,1760.0,69614.0,0,0.0,20,71374.0,1760.0,2,69614.0,2,3500.0,2,3,69614.0,0.0,88000.0,-18386.0,79.1,WITHIN_BUDGET
+2026-03,21,111944.0,5149.0,106795.0,0,0.0,21,111944.0,5149.0,2,106795.0,3,4251.0,2,3,106795.0,0.0,88000.0,18795.0,121.4,BREACHED
+2026-04,20,81494.0,1730.0,79764.0,0,0.0,20,81494.0,1730.0,2,79764.0,2,3270.0,2,3,79764.0,0.0,88000.0,-8236.0,90.6,NEAR_LIMIT

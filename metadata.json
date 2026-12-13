@@ -1,0 +1,6 @@
+{
+  "name": "RupeeLedger — Personal Expense Tracker & Budget Dashboard",
+  "description": "Industry-grade INR personal expense tracker, ETL data quality reconciliation engine, budget breach dashboard, AI financial strategist, and downloadable Python Dash & SQLite Data Analyst project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
